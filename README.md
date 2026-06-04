@@ -4,7 +4,7 @@ An end-to-end e-commerce optimization project examining checkout drop-offs, paym
 
 ---
 
-## 📊 Project Artifacts & Documentation
+##  Project Artifacts & Documentation
 
 ### 1. Interactive Analytics Dashboard
 ![Abandonment Dashboard](Abandonment-Dashboard.png)
