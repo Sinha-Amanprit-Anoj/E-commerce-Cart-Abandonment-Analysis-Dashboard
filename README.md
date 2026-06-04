@@ -51,4 +51,4 @@ An end-to-end e-commerce optimization project examining checkout drop-offs, paym
 
 ---
 ## Author
-Sinha Amanprit ANoj
+Sinha Amanprit Anoj
